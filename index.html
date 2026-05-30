@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>在线工具导航</title>
+    <meta name="description" content="复刻 web_tool 的实用资源导航，包含科研办公、素材资源、开发设计、资讯学习等分类。">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="回到顶部">
+        <span class="brand-mark">W</span>
+        <span>
+          <strong>在线工具网</strong>
+          <small>Web Tool</small>
+        </span>
+      </a>
+      <nav class="nav" id="categoryNav" aria-label="资源分类"></nav>
+    </aside>
+
+    <main class="main" id="top">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" type="button" aria-label="打开分类导航">☰</button>
+        <div class="quote">疏影横斜水清浅，暗香浮动月黄昏。</div>
+        <a class="about-link" href="https://github.com/geeeeeeeek/web_tool" target="_blank" rel="noreferrer">参考项目</a>
+      </header>
+
+      <section class="search-hero" aria-label="搜索">
+        <div class="hero-copy">
+          <p>实用资源导航综合网站</p>
+          <h1>在线工具导航</h1>
+        </div>
+        <form class="search-box" id="webSearch" target="_blank">
+          <div class="search-tabs" id="searchTabs" role="radiogroup" aria-label="搜索引擎"></div>
+          <div class="search-row">
+            <input id="searchInput" type="search" placeholder="百度一下，你就知道" autocomplete="off">
+            <button type="submit">搜索</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="filter-panel" aria-label="站内筛选">
+        <div>
+          <label for="filterInput">站内筛选</label>
+          <input id="filterInput" type="search" placeholder="输入名称、描述或网址">
+        </div>
+        <div class="stats" id="stats"></div>
+      </section>
+
+      <div class="content" id="content"></div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
